@@ -129,6 +129,7 @@ payload:
   - 'DOMAIN,ps.res.netease.com'
   - 'DOMAIN-SUFFIX,cslee.cc'
   - 'DOMAIN-SUFFIX,metaiot.group'
+  - 'DOMAIN-SUFFIX,edu.cn'
   - 'DOMAIN-SUFFIX,leee.space'
   - 'DOMAIN-SUFFIX,shengpeng.wang'
   - 'DOMAIN-SUFFIX,imgcdn.cc.cd'
