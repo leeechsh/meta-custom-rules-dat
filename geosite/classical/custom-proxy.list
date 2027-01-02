@@ -1,0 +1,15 @@
+DOMAIN,tailscale.com
+DOMAIN-SUFFIX,linux.do
+DOMAIN-SUFFIX,cloudflare-dns.com
+DOMAIN-SUFFIX,dns.google
+DOMAIN-SUFFIX,reddit.com
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,discord.gg
+DOMAIN-SUFFIX,steamcommunity.com
+DOMAIN-SUFFIX,hf.space
+DOMAIN-SUFFIX,entrust.net
+DOMAIN-SUFFIX,digicert.com
+DOMAIN-SUFFIX,imgurl.org
+DOMAIN-SUFFIX,wandb.ai
+DOMAIN-SUFFIX,blobstore.apple.com
+DOMAIN-SUFFIX,ocsp.verisign.net
